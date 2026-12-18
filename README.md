@@ -4,8 +4,6 @@
 
 **Network Engineer · Network Security · NetSec Automation**
 
-*IT Student @ University of Transport and Communications (UTC) · GPA 3.67 / 4.0*
-
 [![NETLAB Portal](https://img.shields.io/badge/NETLAB-Live%20Platform-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nguyxntinys.github.io/netlab/)
 [![Email](https://img.shields.io/badge/Email-nvt5405%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nvt5405@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-NguyxnTinys-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NguyxnTinys)
@@ -17,7 +15,6 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Education:** Information Technology, University of Transport and Communications (2023 – Present) — **GPA 3.67/4.0**
 - 🛡️ **Focus Areas:** Enterprise Networking (CCNA), Network Security, Linux/System Administration, and Python Network Automation (Netmiko, Paramiko, SOAR, CIS Hardening)
 - 🔬 **Research:** Deep Learning for **Intrusion Detection Systems (IDS)** & Computer Vision (2× 2nd Prize in Student Scientific Research)
 - 🚀 **Flagship Project:** Creator of [**NETLAB**](https://nguyxntinys.github.io/netlab/) — an interactive Networking, Network Security & Docker CTF Lab platform
@@ -49,10 +46,10 @@
 | :---: | :--- | :--- |
 | **2026** | **CCNA** — Course Completion Certificate | BKACAD |
 | **2026** | **Google Network Security Specialization** | Google · Coursera |
-| **2025–2026** | 🥈 **2nd Prize** — Student Scientific Research: *Deep Learning Models in Intrusion Detection Systems (IDS)* | UTC |
-| **2025–2026** | 🥈 **2nd Prize** — Student Scientific Research: *Deep Learning Applications in Image Stitching* | UTC |
+| **2025–2026** | 🥈 **2nd Prize** — Student Scientific Research: *Deep Learning Models in Intrusion Detection Systems (IDS)* | Student Research |
+| **2025–2026** | 🥈 **2nd Prize** — Student Scientific Research: *Deep Learning Applications in Image Stitching* | Student Research |
 | **2025** | **TOEIC Listening & Reading: 555 / 990** | IIG Vietnam |
-| **2024–2025** | 🥉 **3rd Prize** — Student Scientific Research: *Task Management Software with AppSheet* | UTC |
+| **2024–2025** | 🥉 **3rd Prize** — Student Scientific Research: *Task Management Software with AppSheet* | Student Research |
 
 ---
 
