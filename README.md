@@ -27,8 +27,8 @@
 
 ### 🚀 Featured Projects
 
-#### 1. [NETLAB — Networking, Network Security & Docker Lab Platform](https://nguyxntinys.github.io/netlab/)
-> Static SPA + Python Content Builder + Local Docker Lab Agent + Firebase Sync ([Source](https://github.com/NguyxnTinys/netlab))
+#### 1. [NETLAB — Networking, Network Security & Docker Lab Platform](https://nguyxntinys.github.io/netlab/) *(Code with AI)*
+> Built with AI-assisted development · Static SPA + Python Content Builder + Local Docker Lab Agent + Firebase Sync ([Source](https://github.com/NguyxnTinys/netlab))
 
 - **21+ Containerized Security Labs** running locally via Docker Compose (`./lab agent`), isolated on `127.0.0.1` with dynamic flags and 3 difficulty levels (`easy | medium | hard`).
 - **VCS Exam & Spaced-Repetition Practice:** Structured learning tracks with Leitner SRS (1–3–7–16–35 days), regex log/PCAP viewer, and in-browser Python execution via **Pyodide (WASM)**.
@@ -40,18 +40,6 @@
 
 #### 3. Enterprise Network Infrastructure Simulation *(Cisco Packet Tracer · EVE-NG)*
 - Designed and configured enterprise LAN/WAN architectures featuring **VLANs, 802.1Q Trunking, Dynamic Routing, NAT, and ACLs**, with end-to-end connectivity & fault troubleshooting.
-
----
-
-### 🧪 Hands-On Security & Automation Labs (NETLAB)
-
-| Track | Lab Modules | Core Skills & Standards |
-| :--- | :--- | :--- |
-| 🛡️ **Network Security Foundations** | `net-00a` – `net-00d` | Open-port & `0.0.0.0` bind auditing, `access.log` threat hunting, `tshark` PCAP forensics, `iptables` firewall hardening |
-| 🐳 **WBS Network Security (VCS)** | `net-01a`, `net-02a` – `net-02b` | Layer-4 DDoS PCAP analysis, Nginx application-layer hardening, Python/Bash switch config auditing |
-| 🤖 **NetSec Automation** | `auto-01` – `auto-04` | Mini-SOAR (Suricata `eve.json` → Auto-Block Webhook), Conflict-Aware ACL Guard (shadowing & lockout), CIS Config Auditor & Auto-Hardening, Closed-Loop Verification & Auto-Rollback |
-| 🕸️ **Web Security (OWASP Top 10)** | `web-01` – `web-08` | IDOR, SQL Injection, Command Injection, Stored XSS, Weak JWT, Path Traversal, SSRF, Security Misconfiguration |
-| 🧭 **Linux & Recon Basics** | `intro-01` – `intro-02` | Information disclosure analysis & Linux server administration fundamentals |
 
 ---
 
